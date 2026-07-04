@@ -1,0 +1,25 @@
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Regular Expressions (re)
+* Jupyter Notebook
+* Pickle
+
+---
+
+## Project Workflow
+
+1. Load Dataset
+2. Data Exploration
+3. Sentiment Label Creation
+4. Text Cleaning
+5. TF-IDF Vectorization
+6. Train-Test Split
+7. Model Training using Multinomial Naive Bayes
+8. Model Evaluation
+9. Sentiment Prediction
+10. Save Trained Model
